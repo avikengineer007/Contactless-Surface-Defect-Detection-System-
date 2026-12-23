@@ -1,0 +1,5 @@
+numpy==2.5.4
+opencv-python-headless==5.0.0.93
+PyYAML==6.0.3
+rich==15.0.0
+pytest==9.1.1
